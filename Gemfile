@@ -31,7 +31,7 @@ gem 'active_model_serializers', '~> 0.10.13'
 gem 'rack-cors'
 
 # Dependency Injection / Service Objects
-gem 'dry-system', '~> 0.23'
+gem 'dry-system', '~> 1.2'
 gem 'dry-transaction', '~> 0.13'
 gem 'dry-validation', '~> 1.7'
 
