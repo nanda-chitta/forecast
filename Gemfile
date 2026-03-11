@@ -71,7 +71,7 @@ group :development, :test do
 
   gem 'rspec-rails', '~> 7.0'
   gem 'factory_bot_rails'
-  gem 'faker', '~> 3.1'
+  gem 'faker', '~> 3.6'
 
   # Code quality
   gem 'rubocop', require: false
